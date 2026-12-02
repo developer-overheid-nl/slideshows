@@ -4,9 +4,8 @@ informatie. Maar misschien zijn de slides juist wel een goed opwarmer voor het o
 Tweede invuloefening is eigenlijk gelijk aan de eerste. Mag weg.
 
 De input.json is een voorbeeld van developer.overheid.nl. Dit is verwarrend voor de user want die
-denk dat ie die van ons aanpast. Dit veranderen naar een duidelijk voorbeeld.
-
-- Bijvoorbeeld 150
+denk dat ie die van ons aanpast. Dit veranderen naar een duidelijk voorbeeld. >
+https://github.com/developer-overheid-nl/repo-docs-generator/issues/56
 
 Comments toevoegen in input.jsonc > comments ter guidance, bijvoorbeeld organisaties TOOI url.
 

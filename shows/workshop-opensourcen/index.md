@@ -131,7 +131,7 @@ Ja, het voelde als developer dus gek om in die context ook te bouwen, omdat er n
 - Transparantie
   - Wetten > worden die nageleefd?
   - Algoritmes, sluiten die geen mensen uit?
-  - Code; is die veilig?
+  - Security; meer ogen!
 - Vinden van stakeholders > andere organisaties
 
 ## Community opbouwen
@@ -146,7 +146,8 @@ Ja, het voelde als developer dus gek om in die context ook te bouwen, omdat er n
 - Welke obstakels zijn er?
 - Welke issues zijn toegankelijk? Laat deze staan. Plugin-opzet?
 - Rijk meerdere communicatie-kanalen aan
-- Als je tijd hebt; ga naar conferenties.
+- Ga naar conferenties!
+- Geen presentaties
 
 ## Oefening 1: Waarom wil je dit project open sourcen?
 
@@ -156,27 +157,21 @@ Oefening, schrijf op:
 
 - Waarom wil ik dit project zelf open sourcen?
 - Waarom is het nuttig voor jouw organisatie?
-- Probeer een paar doelen op te schrijven
+- Welke doelen heb je met dit project?
 
 <button class="countdown" data-minutes="2">02:00</button>
 
-<!-- 2 minuten: iedereen schrijft voor zichzelf een paar doelen op. -->
-
-## Oefening 2: Welke doelen heb je met dit project?
+## Oefening 2: Welke nuttige features zijn te onderscheiden?
 
 <!-- _class: timer -->
 
 Oefening, schrijf op:
 
-- Wat moet het project bereiken door open source te zijn?
-- Hergebruik door andere organisaties? Bijdragen van buitenaf? Transparantie?
-- Wanneer is het voor jou geslaagd?
+- Welke onderdelen onderscheidt het project?
 
 <button class="countdown" data-minutes="2">02:00</button>
 
-<!-- 2 minuten: van persoonlijke motieven naar doelen voor het project zelf. -->
-
-## Oefening 3: Wie zijn mijn stakeholders/ doelgroepen?
+## Oefening 2: Wie zijn mijn stakeholders/ doelgroepen?
 
 <!-- _class: timer -->
 
@@ -314,7 +309,7 @@ Bron: interoperable-europe.ec.europa.eu/collection/eupl
     <li><code>reuse lint</code> controleert het, ook in je CI</li>
     <li>Voorbeeld op onze kennisbank: Kennisbank > Open Source > Standaarden > REUSE</li>
   </ul>
-  
+
 <!--
 Het LICENSE-bestand in de root zegt vaak weinig over alles wat er in een project zit:
 fonts, afbeeldingen, gekopieerde libraries hebben vaak een heel andere licentie.
