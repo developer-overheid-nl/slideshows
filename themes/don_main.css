@@ -1622,18 +1622,9 @@ section .countdown::after {
 section .countdown.running::after {
   content: "⏸ klik om te pauzeren";
 }
-section .countdown.done {
-  background: #d52b1e;
-  animation: countdown-done 1s steps(2) infinite;
-}
+/* Op 00:00 blijft de klok gewoon staan, zonder kleur of animatie. */
 section .countdown.done::after {
-  content: "⟲ tijd! klik om opnieuw te starten";
-  color: #ffffff;
-}
-@keyframes countdown-done {
-  50% {
-    background: #0f172a;
-  }
+  content: "⟲ klik om opnieuw te starten";
 }
 
 /* QR-code met bijschrift rechts op de slide, bv. naar de meetup op een vragen-slide.
