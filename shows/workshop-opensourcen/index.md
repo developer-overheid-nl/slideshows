@@ -67,6 +67,11 @@ Laten we een rondje doen
 1. Samen invullen: `publiccode.yml` en community files
 1. Recap en vragen
 
+<div class="meetup">
+  <img src="./img/qr-slides.svg" alt="QR-code naar deze slides" />
+  <p><strong>Volg de slides mee</strong></p>
+</div>
+
 ## COVID-19: front-end dev VWS
 
 <!-- _class: invert title-left -->
@@ -133,6 +138,15 @@ Ja, het voelde als developer dus gek om in die context ook te bouwen, omdat er n
 
 - Dit is eigenlijk een functie opzich
 - Kost veel tijd maar ook resources, draagvlak!
+- Denk aan onze Mastodon
+- Gebruik developer.overheid.nl > Gastblog
+
+## Verplaats je in de contributer
+
+- Welke obstakels zijn er?
+- Welke issues zijn toegankelijk? Laat deze staan. Plugin-opzet?
+- Rijk meerdere communicatie-kanalen aan
+- Als je tijd hebt; ga naar conferenties.
 
 ## Oefening 1: Waarom wil je dit project open sourcen?
 
@@ -306,12 +320,10 @@ Het LICENSE-bestand in de root zegt vaak weinig over alles wat er in een project
 fonts, afbeeldingen, gekopieerde libraries hebben vaak een heel andere licentie.
 Met REUSE leg je per map/path vast welke licentie en welk copyright geldt.
 
-Ons eigen voorbeeld (de REUSE.toml van developer.overheid.nl) staat op de kennisbank:
-Kennisbank > Open Source > Standaarden > REUSE
-developer.overheid.nl/kennisbank/open-source/standaarden/reuse
-Daar staan ook de commando's (reuse lint, reuse download --all) en CI-voorbeelden
-voor GitHub, GitLab en Forgejo.
--->
+Ons eigen voorbeeld (de REUSE.toml van developer.overheid.nl) staat op de kennisbank: Kennisbank >
+Open Source > Standaarden > REUSE developer.overheid.nl/kennisbank/open-source/standaarden/reuse
+Daar staan ook de commando's (reuse lint, reuse download --all) en CI-voorbeelden voor GitHub,
+GitLab en Forgejo. -->
 
 ## REUSE checken en repareren
 
@@ -609,9 +621,9 @@ Na afloop: wie had al een CVD-proces in de organisatie, en past dit daarop?
 ```markdown
 # Changelog
 
-Alle noemenswaardige wijzigingen aan dit project staan in dit bestand.
-Format volgens [Keep a Changelog](https://keepachangelog.com/nl/1.1.0/),
-versienummers volgens [Semantic Versioning](https://semver.org/lang/nl/).
+Alle noemenswaardige wijzigingen aan dit project staan in dit bestand. Format volgens
+[Keep a Changelog](https://keepachangelog.com/nl/1.1.0/), versienummers volgens
+[Semantic Versioning](https://semver.org/lang/nl/).
 
 ## [Unreleased]
 
