@@ -1,0 +1,32 @@
+/*!
+  @theme code_overheid_main
+*/
+
+@import "don_main";
+
+/*
+  Neemt alle layouts en componenten van don_main over en injecteert uitsluitend
+  het kleurenpalet van code.overheid.nl.
+
+  Gebruik in de front matter van een presentatie:
+  theme: code_overheid_main
+*/
+:root {
+  --code-overheid-paars: #42145f;
+  --code-overheid-paars-rgb: 66, 20, 95;
+  --code-overheid-paars-knop: #3d1a6e;
+  --code-overheid-paars-knop-rgb: 61, 26, 110;
+  --code-overheid-roze: #f092cd;
+  --code-overheid-roze-donker: #e060a0;
+  --code-overheid-roze-licht: #f5b0dc;
+
+  /* De semantische kleurvariabelen uit het geïmporteerde hoofdthema. */
+  --don-hemelblauw: var(--code-overheid-paars);
+  --don-hemelblauw-rgb: var(--code-overheid-paars-rgb);
+  --don-blauw: var(--code-overheid-paars-knop);
+  --don-blauw-rgb: var(--code-overheid-paars-knop-rgb);
+  --don-donkerblauw: var(--code-overheid-paars);
+  --don-donkerblauw-rgb: var(--code-overheid-paars-rgb);
+  --don-lichtblauw-100: var(--code-overheid-roze);
+  --don-lichtblauw-200: var(--code-overheid-roze-licht);
+}
