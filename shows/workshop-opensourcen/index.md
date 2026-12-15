@@ -67,6 +67,11 @@ Laten we een rondje doen
 1. Samen invullen: `publiccode.yml` en community files
 1. Recap en vragen
 
+<div class="meetup">
+  <img src="./img/qr-slides.svg" alt="QR-code naar deze slides" />
+  <p><strong>Volg de slides mee</strong></p>
+</div>
+
 ## COVID-19: front-end dev VWS
 
 <!-- _class: invert title-left -->
@@ -126,13 +131,23 @@ Ja, het voelde als developer dus gek om in die context ook te bouwen, omdat er n
 - Transparantie
   - Wetten > worden die nageleefd?
   - Algoritmes, sluiten die geen mensen uit?
-  - Code; is die veilig?
+  - Security; meer ogen!
 - Vinden van stakeholders > andere organisaties
 
 ## Community opbouwen
 
 - Dit is eigenlijk een functie opzich
 - Kost veel tijd maar ook resources, draagvlak!
+- Denk aan onze Mastodon
+- Gebruik developer.overheid.nl > Gastblog
+
+## Verplaats je in de contributer
+
+- Welke obstakels zijn er?
+- Welke issues zijn toegankelijk? Laat deze staan. Plugin-opzet?
+- Rijk meerdere communicatie-kanalen aan
+- Ga naar conferenties!
+- Geen presentaties
 
 ## Oefening 1: Waarom wil je dit project open sourcen?
 
@@ -142,27 +157,21 @@ Oefening, schrijf op:
 
 - Waarom wil ik dit project zelf open sourcen?
 - Waarom is het nuttig voor jouw organisatie?
-- Probeer een paar doelen op te schrijven
+- Welke doelen heb je met dit project?
 
 <button class="countdown" data-minutes="2">02:00</button>
 
-<!-- 2 minuten: iedereen schrijft voor zichzelf een paar doelen op. -->
-
-## Oefening 2: Welke doelen heb je met dit project?
+## Oefening 2: Welke nuttige features zijn te onderscheiden?
 
 <!-- _class: timer -->
 
 Oefening, schrijf op:
 
-- Wat moet het project bereiken door open source te zijn?
-- Hergebruik door andere organisaties? Bijdragen van buitenaf? Transparantie?
-- Wanneer is het voor jou geslaagd?
+- Welke onderdelen onderscheidt het project?
 
 <button class="countdown" data-minutes="2">02:00</button>
 
-<!-- 2 minuten: van persoonlijke motieven naar doelen voor het project zelf. -->
-
-## Oefening 3: Wie zijn mijn stakeholders/ doelgroepen?
+## Oefening 2: Wie zijn mijn stakeholders/ doelgroepen?
 
 <!-- _class: timer -->
 
@@ -300,18 +309,16 @@ Bron: interoperable-europe.ec.europa.eu/collection/eupl
     <li><code>reuse lint</code> controleert het, ook in je CI</li>
     <li>Voorbeeld op onze kennisbank: Kennisbank > Open Source > Standaarden > REUSE</li>
   </ul>
-  
+
 <!--
 Het LICENSE-bestand in de root zegt vaak weinig over alles wat er in een project zit:
 fonts, afbeeldingen, gekopieerde libraries hebben vaak een heel andere licentie.
 Met REUSE leg je per map/path vast welke licentie en welk copyright geldt.
 
-Ons eigen voorbeeld (de REUSE.toml van developer.overheid.nl) staat op de kennisbank:
-Kennisbank > Open Source > Standaarden > REUSE
-developer.overheid.nl/kennisbank/open-source/standaarden/reuse
-Daar staan ook de commando's (reuse lint, reuse download --all) en CI-voorbeelden
-voor GitHub, GitLab en Forgejo.
--->
+Ons eigen voorbeeld (de REUSE.toml van developer.overheid.nl) staat op de kennisbank: Kennisbank >
+Open Source > Standaarden > REUSE developer.overheid.nl/kennisbank/open-source/standaarden/reuse
+Daar staan ook de commando's (reuse lint, reuse download --all) en CI-voorbeelden voor GitHub,
+GitLab en Forgejo. -->
 
 ## REUSE checken en repareren
 
@@ -609,9 +616,9 @@ Na afloop: wie had al een CVD-proces in de organisatie, en past dit daarop?
 ```markdown
 # Changelog
 
-Alle noemenswaardige wijzigingen aan dit project staan in dit bestand.
-Format volgens [Keep a Changelog](https://keepachangelog.com/nl/1.1.0/),
-versienummers volgens [Semantic Versioning](https://semver.org/lang/nl/).
+Alle noemenswaardige wijzigingen aan dit project staan in dit bestand. Format volgens
+[Keep a Changelog](https://keepachangelog.com/nl/1.1.0/), versienummers volgens
+[Semantic Versioning](https://semver.org/lang/nl/).
 
 ## [Unreleased]
 
