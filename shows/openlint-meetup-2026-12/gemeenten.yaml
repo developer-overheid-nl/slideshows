@@ -1,0 +1,25 @@
+openapi: 3.0.3
+info:
+  title: Gemeenten API
+  version: 1.0.0
+  description: Overzicht van Nederlandse gemeenten
+  contact:
+    name: Team API
+    email: api@example.org
+    url: https://example.org
+servers:
+  - url: http://api.example.org/gemeenten
+paths:
+  /Gemeenten:
+    get:
+      operationId: listGemeenten
+      description: Lijst van gemeenten
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object

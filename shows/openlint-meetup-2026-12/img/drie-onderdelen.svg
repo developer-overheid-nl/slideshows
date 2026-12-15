@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="11" refX="7" refY="5.5" orient="auto">
+      <polygon points="0 0, 14 5.5, 0 11" fill="#154273"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="1" dy="2" stdDeviation="3" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Rij 1: rulesets -->
+  <text x="20" y="16" font-size="14" font-weight="600" fill="#555">RULESETS</text>
+  <g font-size="17" text-anchor="middle">
+    <rect x="20" y="26" width="195" height="62" rx="10" fill="#e8f4fc" stroke="#017bc6" stroke-width="1.5"/>
+    <text x="117" y="53" fill="#154273" font-weight="600">API Design Rules</text>
+    <text x="117" y="74" fill="#555" font-size="13">Logius</text>
+
+    <rect x="235" y="26" width="195" height="62" rx="10" fill="#e8f4fc" stroke="#017bc6" stroke-width="1.5"/>
+    <text x="332" y="53" fill="#154273" font-weight="600">publiccode.yml</text>
+    <text x="332" y="74" fill="#555" font-size="13">developer.overheid.nl</text>
+
+    <rect x="450" y="26" width="195" height="62" rx="10" fill="#e8f4fc" stroke="#017bc6" stroke-width="1.5"/>
+    <text x="547" y="53" fill="#154273" font-weight="600">JSON-FG</text>
+    <text x="547" y="74" fill="#555" font-size="13">OGC</text>
+
+    <rect x="665" y="26" width="195" height="62" rx="10" fill="#fff" stroke="#017bc6" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="762" y="53" fill="#154273" font-weight="600">Jouw regels</text>
+    <text x="762" y="74" fill="#555" font-size="13">je eigen organisatie</text>
+  </g>
+
+  <!-- Pijl rulesets -> spec -->
+  <line x1="440" y1="92" x2="440" y2="142" stroke="#154273" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="452" y="122" font-size="14" fill="#154273">conformeren aan</text>
+
+  <!-- Rij 2: specificatie -->
+  <rect x="20" y="150" width="840" height="92" rx="12" fill="#017bc6" filter="url(#shadow)"/>
+  <text x="440" y="188" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">OpenLint-specificatie</text>
+  <text x="440" y="220" text-anchor="middle" font-size="16" fill="#e8f4fc">rulesetformaat · ruim 90 genummerde eisen · JSON Schema · 255 conformancetests</text>
+
+  <!-- Pijl spec -> linters -->
+  <line x1="440" y1="246" x2="440" y2="296" stroke="#154273" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="452" y="276" font-size="14" fill="#154273">getest met de conformancetests</text>
+
+  <!-- Rij 3: linters -->
+  <g font-size="17" text-anchor="middle">
+    <rect x="20" y="304" width="195" height="92" rx="10" fill="#f0faf4" stroke="#0a5" stroke-width="1.5"/>
+    <text x="117" y="334" fill="#065f46" font-weight="600">OpenLint-toolbox</text>
+    <text x="117" y="356" fill="#555" font-size="13">JavaScript: CLI, browser</text>
+    <text x="117" y="375" fill="#555" font-size="13">library, MCP-server</text>
+
+    <rect x="235" y="304" width="195" height="92" rx="10" fill="#f0faf4" stroke="#0a5" stroke-width="1.5"/>
+    <text x="332" y="334" fill="#065f46" font-weight="600">vacuum</text>
+    <text x="332" y="356" fill="#555" font-size="13">Go: één binary</text>
+    <text x="332" y="375" fill="#555" font-size="13">--openlint</text>
+
+    <rect x="450" y="304" width="195" height="92" rx="10" fill="#f8f9fa" stroke="#999" stroke-width="1.5"/>
+    <text x="547" y="334" fill="#444" font-weight="600">Spectral</text>
+    <text x="547" y="356" fill="#555" font-size="13">de oorsprong</text>
+    <text x="547" y="375" fill="#555" font-size="13">getest als referentie</text>
+
+    <rect x="665" y="304" width="195" height="92" rx="10" fill="#fff" stroke="#0a5" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="762" y="334" fill="#065f46" font-weight="600">De volgende</text>
+    <text x="762" y="356" fill="#555" font-size="13">elke taal,</text>
+    <text x="762" y="375" fill="#555" font-size="13">elke editor</text>
+  </g>
+
+  <!-- Community -->
+  <rect x="890" y="26" width="190" height="370" rx="12" fill="#154273" filter="url(#shadow)"/>
+  <text x="985" y="66" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Community</text>
+  <g font-size="15" fill="#e8f4fc" text-anchor="middle">
+    <text x="985" y="120">geen eigenaar</text>
+    <text x="985" y="170">wekelijkse</text>
+    <text x="985" y="190">office hours</text>
+    <text x="985" y="240">besluiten in</text>
+    <text x="985" y="260">het openbaar</text>
+    <text x="985" y="310">Open Source Europe</text>
+    <text x="985" y="330">als fiscal host</text>
+  </g>
+</svg>
