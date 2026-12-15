@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Een gesnoeide kerstboom met drie takjes</title>
+  <desc id="desc">Dezelfde Git-kerstboom is teruggesnoeid tot een kale stam met drie kleine vertakkingen.</desc>
+  <style>
+    :root {
+      --rijksblauw: #007bc7;
+      --donkerblauw: #154273;
+      --lichtblauw: #cce7f4;
+      --mint: #76d2b6;
+      --geel: #f9e11e;
+      --rood: #d52b1e;
+      --wit: #fff;
+    }
+    .branch { fill: none; stroke: var(--donkerblauw); stroke-width: 13; stroke-linecap: round; stroke-linejoin: round; }
+    .twig { fill: none; stroke: var(--mint); stroke-width: 8; stroke-linecap: round; }
+    .node { fill: var(--wit); stroke: var(--donkerblauw); stroke-width: 8; }
+    .cut { fill: var(--lichtblauw); stroke: var(--donkerblauw); stroke-width: 7; }
+  </style>
+  <defs>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#154273" flood-opacity=".16"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="450" cy="824" rx="220" ry="34" fill="var(--lichtblauw)"/>
+
+  <g opacity=".34" fill="none" stroke="var(--rijksblauw)" stroke-width="5" stroke-dasharray="10 16" stroke-linecap="round">
+    <path d="M450 441C342 399 295 332 253 259"/>
+    <path d="M450 581C585 550 660 476 712 392"/>
+    <path d="M450 702C312 703 234 733 160 766"/>
+    <circle cx="246" cy="247" r="16"/>
+    <circle cx="718" cy="379" r="16"/>
+    <circle cx="146" cy="772" r="16"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M394 797 407 270h86l13 527Z" fill="var(--donkerblauw)"/>
+    <path d="M354 815h192a22 22 0 0 1 22 22v8H332v-8a22 22 0 0 1 22-22Z" fill="var(--rijksblauw)"/>
+    <ellipse class="cut" cx="450" cy="270" rx="43" ry="14"/>
+    <ellipse cx="450" cy="270" rx="20" ry="6" fill="none" stroke="var(--rijksblauw)" stroke-width="4"/>
+  </g>
+
+  <path d="m450 70 14 29 32 5-23 22 6 32-29-15-29 15 6-32-23-22 32-5Z" fill="var(--geel)" stroke="var(--donkerblauw)" stroke-width="7" stroke-linejoin="round"/>
+
+  <g>
+    <path class="branch" d="M419 431C358 423 313 390 278 343"/>
+    <path class="branch" d="M487 570C549 556 591 520 619 473"/>
+    <path class="branch" d="M407 697C354 697 317 712 282 740"/>
+    <path class="twig" d="m324 390-12-58M328 393l-57-5M569 533l8-55M574 528l52-12M332 710l-20-39"/>
+    <path class="twig" d="m450 251 1-56"/>
+
+    <circle class="node" cx="278" cy="343" r="16"/>
+    <circle class="node" cx="619" cy="473" r="16"/>
+    <circle class="node" cx="282" cy="740" r="16"/>
+    <circle class="node" cx="450" cy="421" r="13"/>
+    <circle class="node" cx="450" cy="559" r="13"/>
+    <circle class="node" cx="450" cy="690" r="13"/>
+  </g>
+
+  <g fill="var(--mint)">
+    <ellipse cx="307" cy="329" rx="11" ry="23" transform="rotate(-25 307 329)"/>
+    <ellipse cx="270" cy="383" rx="23" ry="11" transform="rotate(12 270 383)"/>
+    <ellipse cx="581" cy="476" rx="11" ry="23" transform="rotate(18 581 476)"/>
+    <ellipse cx="628" cy="508" rx="23" ry="11" transform="rotate(-18 628 508)"/>
+    <ellipse cx="306" cy="666" rx="11" ry="23" transform="rotate(-30 306 666)"/>
+    <ellipse cx="451" cy="191" rx="10" ry="21"/>
+  </g>
+
+  <g>
+    <circle cx="435" cy="428" r="23" fill="var(--geel)" stroke="var(--wit)" stroke-width="5"/>
+    <circle cx="467" cy="571" r="20" fill="var(--rood)" stroke="var(--wit)" stroke-width="5"/>
+  </g>
+
+  <g fill="var(--donkerblauw)">
+    <path d="m263 334 15-7-4 17Z"/>
+    <path d="m631 463-15-6 3 17Z"/>
+    <path d="m271 749 18-1-12 14Z"/>
+  </g>
+</svg>

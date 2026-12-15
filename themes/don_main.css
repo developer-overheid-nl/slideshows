@@ -201,6 +201,36 @@ section img.img-centered {
   margin: 0 auto;
 }
 
+/* Demoslide met een grote navigatieknop. Gebruik: <!-- _class: demo --> met
+   een Markdown-link naar de demo, bijvoorbeeld [Start de demo](https://…). */
+section.demo {
+  align-items: center;
+  text-align: center;
+}
+section.demo a {
+  display: inline-block;
+  min-inline-size: 24px;
+  min-block-size: 24px;
+  padding: 0.55em 1.1em;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  background: var(--don-blauw);
+  border-radius: 6px;
+  box-shadow: 0 4px 0 var(--don-donkerblauw);
+}
+section.demo a:hover {
+  background: var(--don-donkerblauw);
+}
+section.demo a:active {
+  translate: 0 2px;
+  box-shadow: 0 2px 0 var(--don-donkerblauw);
+}
+section.demo a:focus-visible {
+  outline: 3px solid var(--don-donkerblauw);
+  outline-offset: 4px;
+}
+
 section.image h2 {
   display: none;
 }
