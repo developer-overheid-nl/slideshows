@@ -1,0 +1,76 @@
+/*!
+  @theme code_overheid_main
+*/
+
+@import "don_main";
+
+/*
+  Neemt alle layouts en componenten van don_main over en injecteert uitsluitend
+  het kleurenpalet van code.overheid.nl.
+
+  Gebruik in de front matter van een presentatie:
+  theme: code_overheid_main
+*/
+:root {
+  --code-overheid-paars: #42145f;
+  --code-overheid-paars-rgb: 66, 20, 95;
+  --code-overheid-paars-knop: #3d1a6e;
+  --code-overheid-paars-knop-rgb: 61, 26, 110;
+  --code-overheid-roze: #f092cd;
+  --code-overheid-roze-donker: #e060a0;
+  --code-overheid-roze-licht: #f5b0dc;
+
+  /* Het stippenraster uit de roze hero van de codeoverheid-slide. */
+  --code-overheid-raster: rgba(var(--code-overheid-paars-rgb), 0.18);
+
+  /* De semantische kleurvariabelen uit het geïmporteerde hoofdthema. */
+  --don-hemelblauw: var(--code-overheid-paars);
+  --don-hemelblauw-rgb: var(--code-overheid-paars-rgb);
+  --don-blauw: var(--code-overheid-paars-knop);
+  --don-blauw-rgb: var(--code-overheid-paars-knop-rgb);
+  --don-donkerblauw: var(--code-overheid-paars);
+  --don-donkerblauw-rgb: var(--code-overheid-paars-rgb);
+  --don-lichtblauw-100: var(--code-overheid-roze);
+  --don-lichtblauw-200: var(--code-overheid-roze-licht);
+}
+
+/* `invert` krijgt de achtergrond van de codeoverheid-slide (tweakers-dev-summit
+   #30): een roze vlak met een paars stippenraster van 24px. De witte
+   kaartenstrook hoort bij die specifieke slide-layout en zit hier niet in.
+   Op roze is paars 6,5:1 leesbaar; wit is dat niet (2,2:1). */
+section.invert,
+section.page-image-only {
+  color: var(--code-overheid-paars);
+  background-color: var(--code-overheid-roze) !important;
+  background-image: radial-gradient(
+    var(--code-overheid-raster) 1.5px,
+    transparent 1.5px
+  );
+  background-size: 24px 24px;
+}
+
+section.invert h1,
+section.invert h2,
+section.invert a {
+  color: var(--code-overheid-paars) !important;
+}
+
+section.invert h2 strong {
+  color: var(--code-overheid-paars-knop);
+}
+
+/* De metadata onder de titel (sprekers, tagline, datum) in wit op de roze
+   achtergrond, zoals op de titelslides uit don_main. */
+section.invert .horizontal-list li {
+  color: #fff !important;
+}
+
+/* codeoverheid zonder de paarse titelbanner: losse paarse titel op de roze
+   achtergrond, zoals de hero van code.overheid.nl. De blokken blijven staan.
+   Gebruik: <!-- _class: codeoverheid no-title-banner --> */
+section.codeoverheid.no-title-banner h2 {
+  padding: 0;
+  color: var(--code-overheid-paars) !important;
+  background: none;
+  box-shadow: none;
+}

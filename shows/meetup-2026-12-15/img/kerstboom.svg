@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Een uitbundige kerstboom als Git-beslisboom</title>
+  <desc id="desc">Een kerstboom met talloze vertakkingen, commitnodes en gekleurde kerstballen.</desc>
+  <style>
+    :root {
+      --rijksblauw: #007bc7;
+      --donkerblauw: #154273;
+      --lichtblauw: #cce7f4;
+      --mint: #76d2b6;
+      --geel: #f9e11e;
+      --rood: #d52b1e;
+      --wit: #fff;
+    }
+    .branch { fill: none; stroke: var(--donkerblauw); stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+    .twig { fill: none; stroke: var(--donkerblauw); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+    .node { fill: var(--wit); stroke: var(--donkerblauw); stroke-width: 8; }
+    .ornament { stroke: var(--wit); stroke-width: 5; }
+  </style>
+  <defs>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#154273" flood-opacity=".16"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="450" cy="824" rx="280" ry="34" fill="var(--lichtblauw)"/>
+
+  <g filter="url(#shadow)">
+    <path d="M450 145 326 364h248Z" fill="var(--mint)"/>
+    <path d="M450 238 226 568h448Z" fill="var(--rijksblauw)"/>
+    <path d="M450 358 112 754h676Z" fill="var(--lichtblauw)"/>
+    <path d="M390 724h120v105H390z" fill="var(--donkerblauw)"/>
+    <path d="M354 815h192a22 22 0 0 1 22 22v8H332v-8a22 22 0 0 1 22-22Z" fill="var(--rijksblauw)"/>
+  </g>
+
+  <path d="m450 54 17 35 39 6-28 27 7 39-35-18-35 18 7-39-28-27 39-6Z" fill="var(--geel)" stroke="var(--donkerblauw)" stroke-width="7" stroke-linejoin="round"/>
+
+  <g>
+    <path class="branch" d="M450 746V168"/>
+    <path class="branch" d="M450 692C365 692 286 699 190 731"/>
+    <path class="branch" d="M450 692C541 692 620 705 714 737"/>
+    <path class="branch" d="M450 583C384 576 326 543 276 498"/>
+    <path class="branch" d="M450 583C521 577 579 544 632 496"/>
+    <path class="branch" d="M450 452C405 442 376 413 349 374"/>
+    <path class="branch" d="M450 452C499 441 529 413 553 373"/>
+    <path class="branch" d="M450 325C429 307 416 282 409 252"/>
+    <path class="branch" d="M450 325C475 305 487 280 493 251"/>
+
+    <path class="twig" d="M353 690 303 630M303 699l-76-45M557 695l54-65M622 710l65-52"/>
+    <path class="twig" d="M361 551 363 486M325 535l-72-7M543 552l-4-66M580 533l73-10"/>
+    <path class="twig" d="M401 429 381 367M503 426l23-63M423 293l-38-24M477 292l39-26"/>
+    <path class="twig" d="M258 713 207 662M207 724l-70-19M650 721l46-52M711 737l69-18"/>
+  </g>
+
+  <g>
+    <circle class="node" cx="450" cy="168" r="15"/>
+    <circle class="node" cx="450" cy="325" r="15"/>
+    <circle class="node" cx="450" cy="452" r="15"/>
+    <circle class="node" cx="450" cy="583" r="15"/>
+    <circle class="node" cx="450" cy="692" r="15"/>
+    <circle class="node" cx="190" cy="731" r="16"/>
+    <circle class="node" cx="137" cy="705" r="13"/>
+    <circle class="node" cx="207" cy="662" r="13"/>
+    <circle class="node" cx="227" cy="679" r="13"/>
+    <circle class="node" cx="303" cy="630" r="14"/>
+    <circle class="node" cx="276" cy="498" r="16"/>
+    <circle class="node" cx="253" cy="528" r="13"/>
+    <circle class="node" cx="363" cy="486" r="13"/>
+    <circle class="node" cx="349" cy="374" r="15"/>
+    <circle class="node" cx="381" cy="367" r="12"/>
+    <circle class="node" cx="409" cy="252" r="14"/>
+    <circle class="node" cx="385" cy="269" r="11"/>
+    <circle class="node" cx="714" cy="737" r="16"/>
+    <circle class="node" cx="780" cy="719" r="13"/>
+    <circle class="node" cx="696" cy="669" r="13"/>
+    <circle class="node" cx="687" cy="658" r="13"/>
+    <circle class="node" cx="611" cy="630" r="14"/>
+    <circle class="node" cx="632" cy="496" r="16"/>
+    <circle class="node" cx="653" cy="523" r="13"/>
+    <circle class="node" cx="539" cy="486" r="13"/>
+    <circle class="node" cx="553" cy="373" r="15"/>
+    <circle class="node" cx="526" cy="363" r="12"/>
+    <circle class="node" cx="493" cy="251" r="14"/>
+    <circle class="node" cx="516" cy="266" r="11"/>
+  </g>
+
+  <g>
+    <circle class="ornament" cx="331" cy="662" r="23" fill="var(--geel)"/>
+    <circle class="ornament" cx="572" cy="654" r="23" fill="var(--rood)"/>
+    <circle class="ornament" cx="392" cy="551" r="19" fill="var(--geel)"/>
+    <circle class="ornament" cx="510" cy="522" r="20" fill="var(--mint)"/>
+    <circle class="ornament" cx="447" cy="384" r="17" fill="var(--rood)"/>
+    <circle class="ornament" cx="295" cy="720" r="17" fill="var(--rood)"/>
+    <circle class="ornament" cx="641" cy="733" r="18" fill="var(--geel)"/>
+  </g>
+
+  <g fill="var(--donkerblauw)">
+    <path d="m177 746 17 5-16 10Z"/>
+    <path d="m730 748-17 5 16 10Z"/>
+    <path d="m289 480-4 17 17-7Z"/>
+    <path d="m619 480 4 17-17-7Z"/>
+  </g>
+</svg>
